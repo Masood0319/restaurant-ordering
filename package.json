@@ -1,0 +1,39 @@
+{
+  "name": "saffron-table",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saffron Table — Restaurant Ordering and Table Reservation Platform",
+  "scripts": {
+    "dev": "next dev",
+    "dev:local": "node scripts/dev-local.mjs",
+    "build": "next build",
+    "start": "next start",
+    "seed": "node scripts/seed.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "bcryptjs": "^3.0.2",
+    "cloudinary": "^2.7.0",
+    "clsx": "^2.1.1",
+    "jose": "^6.1.0",
+    "lucide-react": "^0.545.0",
+    "mongoose": "^9.13.1",
+    "next": "16.4.6",
+    "nodemailer": "^7.0.9",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-hook-form": "^7.65.0",
+    "recharts": "^3.2.1",
+    "sonner": "^2.0.7",
+    "tailwind-merge": "^3.3.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "mongodb-memory-server": "^10.2.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17"
+  },
+  "type": "module"
+}

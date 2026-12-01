@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-charcoal-800 antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-charcoal-900;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: #e8a23a;
+    color: #242424;
+  }
+
+  :focus-visible {
+    outline: 2px solid #8b2635;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-semibold uppercase tracking-[0.24em] text-gold-600;
+  }
+
+  .card {
+    @apply rounded-2xl border border-charcoal-100 bg-white shadow-card;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-charcoal-200 bg-white px-3.5 py-2.5 text-sm text-charcoal-800 transition placeholder:text-charcoal-300 focus:border-burgundy-600 focus:outline-none focus:ring-4 focus:ring-burgundy-600/10 disabled:cursor-not-allowed disabled:bg-charcoal-50 disabled:text-charcoal-400;
+  }
+
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-charcoal-700;
+  }
+
+  .hint {
+    @apply mt-1.5 text-xs leading-relaxed text-charcoal-400;
+  }
+
+  .skeleton {
+    @apply relative overflow-hidden rounded-lg bg-charcoal-100;
+  }
+
+  .skeleton::after {
+    content: "";
+    @apply absolute inset-0 -translate-x-full animate-shimmer bg-gradient-to-r from-transparent via-white/60 to-transparent;
+  }
+
+  .table-base {
+    @apply w-full border-collapse text-left text-sm;
+  }
+
+  .table-base thead th {
+    @apply border-b border-charcoal-100 bg-charcoal-50/60 px-4 py-3 text-[11px] font-semibold uppercase tracking-wider text-charcoal-500;
+  }
+
+  .table-base tbody td {
+    @apply border-b border-charcoal-100 px-4 py-3.5 align-middle text-charcoal-700;
+  }
+
+  .table-base tbody tr:hover {
+    @apply bg-cream-50/70;
+  }
+
+  .link-quiet {
+    @apply text-burgundy-700 underline decoration-burgundy-200 underline-offset-4 transition hover:decoration-burgundy-600;
+  }
+
+  .surface-grain {
+    background-image: radial-gradient(circle at 1px 1px, rgba(139, 38, 53, 0.08) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
