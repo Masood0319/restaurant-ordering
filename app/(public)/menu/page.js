@@ -14,7 +14,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Menu",
   description:
-    "Explore the Saffron Table menu: wood-fired grills, biryanis, fresh pasta, desserts and drinks.",
+    "Explore the TarMasCafe menu: wood-fired grills, biryanis, fresh pasta, desserts and drinks.",
 };
 
 const FILTER_KEYS = ["q", "category", "minPrice", "maxPrice", "vegetarian", "available", "sort"];

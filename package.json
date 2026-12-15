@@ -1,8 +1,8 @@
 {
-  "name": "saffron-table",
+  "name": "tarmascafe",
   "version": "1.0.0",
   "private": true,
-  "description": "Saffron Table — Restaurant Ordering and Table Reservation Platform",
+  "description": "TarMasCafe — Restaurant Ordering and Table Reservation Platform",
   "scripts": {
     "dev": "next dev",
     "dev:local": "node scripts/dev-local.mjs",

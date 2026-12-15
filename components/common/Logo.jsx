@@ -40,7 +40,7 @@ export function Logo({ href = "/", variant = "dark", className, compact = false 
             isLight ? "text-cream-100" : "text-charcoal-900"
           )}
         >
-          Saffron Table
+          TarMasCafe
         </span>
         {!compact ? (
           <span

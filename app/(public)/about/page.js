@@ -17,7 +17,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Our story",
   description:
-    "Saffron Table is a modern Indian kitchen and grill in San Francisco, built around live fire and seasonal produce.",
+    "TarMasCafe is a Pakistani kitchen and grill in Mardan, KP, Pakistan, built around live fire and seasonal produce.",
 };
 
 const VALUES = [
@@ -29,7 +29,7 @@ const VALUES = [
   {
     icon: Leaf,
     title: "Seasonal and local",
-    text: "Weekly visits to Bay Area farms decide the vegetable dishes. The menu changes with what is good.",
+    text: "Weekly visits to farms around Mardan decide the vegetable dishes. The menu changes with what is good.",
   },
   {
     icon: HeartHandshake,
@@ -39,9 +39,9 @@ const VALUES = [
 ];
 
 const MILESTONES = [
-  { year: "2016", title: "Twelve seats on Larkin", text: "A counter, a tandoor and a hand-written menu." },
+  { year: "2016", title: "Twelve seats on Nowshehara-Mardan Road", text: "A counter, a tandoor and a hand-written menu." },
   { year: "2019", title: "The grill room", text: "We added a charcoal grill and a proper bar programme." },
-  { year: "2022", title: "Private dining", text: "The Saffron Room opened for 24 guests and chef's tables." },
+  { year: "2022", title: "Private dining", text: "The TarMasCafe dining room opened for 24 guests and chef's tables." },
   { year: "2026", title: "Online, properly", text: "Delivery, pickup and reservations in one platform." },
 ];
 
@@ -53,7 +53,7 @@ export default async function AboutPage() {
       <section className="relative isolate overflow-hidden bg-charcoal-900">
         <Image
           src="/images/interior.jpg"
-          alt="The Saffron Table dining room"
+          alt="The TarMasCafe dining room"
           fill
           priority
           sizes="100vw"
@@ -80,8 +80,8 @@ export default async function AboutPage() {
           <div className="mt-5 space-y-4 text-sm leading-relaxed text-charcoal-600">
             <p>
               Our executive chef, Ishaan Rao, grew up between Hyderabad and his mother’s kitchen in
-              Pune. The menu at Saffron Table is a conversation between those two places: the
-              precision of Hyderabadi biryani and the easy generosity of a family table.
+              Mardan. The menu at TarMasCafe is a conversation with Pashtun and regional Pakistani cooking,
+              bringing the precision of Hyderabadi biryani and the generosity of a family table.
             </p>
             <p>
               Everything begins with the spice ledger — twelve house blends, ground in small batches
@@ -114,7 +114,7 @@ export default async function AboutPage() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
             <Image
               src="/images/hero-table.jpg"
-              alt="Dishes on the pass at Saffron Table"
+              alt="Dishes on the pass at TarMasCafe"
               fill
               sizes="(max-width: 1024px) 100vw, 45vw"
               className="object-cover"

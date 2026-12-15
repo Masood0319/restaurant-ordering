@@ -19,7 +19,7 @@ const env = {
   ...process.env,
   MONGODB_URI: uri,
   NEXT_PUBLIC_APP_URL: process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000",
-  RESTAURANT_TIMEZONE: process.env.RESTAURANT_TIMEZONE || "America/Los_Angeles",
+  RESTAURANT_TIMEZONE: process.env.RESTAURANT_TIMEZONE || "Asia/Karachi",
 };
 
 console.log(`In-memory MongoDB ready at ${uri}`);

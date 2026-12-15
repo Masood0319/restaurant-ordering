@@ -43,7 +43,7 @@ export const GET = route(async (request) => {
   const amountMatches =
     Number(session?.amount_total) === Math.round(Number(order.totalAmount) * 100);
   const currencyMatches =
-    String(session?.currency || "").toUpperCase() === "USD";
+    String(session?.currency || "").toUpperCase() === "PKR";
 
   if (!matchesOrder || !amountMatches || !currencyMatches) {
     throw new ApiError(400, "This payment does not match the order.");

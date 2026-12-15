@@ -21,7 +21,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Delicious Food, Exceptional Experiences",
   description:
-    "Modern Indian kitchen and grill in San Francisco. Explore the menu, order online, or reserve a table at Saffron Table.",
+    "Pakistani kitchen and grill in Mardan, KP, Pakistan. Explore the menu, order online, or reserve a table at TarMasCafe.",
 };
 
 function serializeMenuItem(item) {

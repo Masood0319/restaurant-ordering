@@ -251,20 +251,20 @@ export function CheckoutForm({ user, settings }) {
               </p>
               <Input
                 label="Street address"
-                placeholder="218 Larkin Street, Apt 4"
+                placeholder="Nowshehara-Mardan Road"
                 error={errors.line1?.message}
                 {...register("line1")}
               />
               <div className="grid gap-4 sm:grid-cols-2">
                 <Input
                   label="City"
-                  placeholder="San Francisco"
+                  placeholder="Mardan"
                   error={errors.city?.message}
                   {...register("city")}
                 />
                 <Input
                   label="Postal code"
-                  placeholder="94102"
+                  placeholder="23200"
                   error={errors.postalCode?.message}
                   {...register("postalCode")}
                 />
@@ -287,7 +287,7 @@ export function CheckoutForm({ user, settings }) {
             <Input
               label="Contact number"
               type="tel"
-              placeholder="+1 (415) 555-0134"
+              placeholder="+92 (937) 555-0134"
               error={errors.contactPhone?.message}
               {...register("contactPhone")}
             />

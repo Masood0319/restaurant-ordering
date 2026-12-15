@@ -39,7 +39,7 @@ export const POST = route(async (request) => {
           { label: "Email", value: data.email },
           { label: "Phone", value: data.phone || "—" },
         ],
-        footer: "Sent from the Saffron Table contact form.",
+        footer: "Sent from the TarMasCafe contact form.",
       }),
     });
     delivered = result.sent;

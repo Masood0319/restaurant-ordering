@@ -38,7 +38,7 @@ export function HeroSection({ settings, rating }) {
     <section className="relative isolate overflow-hidden bg-charcoal-900">
       <Image
         src="/images/hero-table.jpg"
-        alt="A candlelit table at Saffron Table set with grilled dishes and wine"
+        alt="A candlelit table at TarMasCafe set with grilled dishes and drinks"
         fill
         priority
         sizes="100vw"
@@ -51,7 +51,7 @@ export function HeroSection({ settings, rating }) {
         <div className="max-w-2xl">
           <p className="eyebrow flex items-center gap-2 text-gold-300">
             <span className="h-px w-8 bg-gold-400/70" />
-            Modern Indian kitchen · San Francisco
+            Pakistani kitchen · Mardan
           </p>
           <h1 className="mt-5 font-display text-4xl leading-[1.04] text-cream-50 sm:text-5xl lg:text-[64px]">
             Delicious Food,
@@ -173,7 +173,7 @@ export function CategoriesSection({ categories }) {
   );
 }
 
-export function PopularSection({ items, currency = "USD" }) {
+export function PopularSection({ items, currency = "PKR" }) {
   if (!items?.length) return null;
 
   return (
@@ -199,7 +199,7 @@ export function PopularSection({ items, currency = "USD" }) {
   );
 }
 
-export function BestSellersSection({ items, currency = "USD" }) {
+export function BestSellersSection({ items, currency = "PKR" }) {
   if (!items?.length) return null;
 
   return (
@@ -229,7 +229,7 @@ export function BestSellersSection({ items, currency = "USD" }) {
             The dishes our regulars order again
           </h2>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-charcoal-500">
-            Ranked from real orders placed at Saffron Table — not a marketing list. Add one to your
+            Ranked from real orders placed at TarMasCafe — not a marketing list. Add one to your
             basket and we will fire it on the grill.
           </p>
 
@@ -270,7 +270,7 @@ export function StorySection({ settings }) {
           <div className="relative aspect-[5/4] overflow-hidden rounded-3xl">
             <Image
               src="/images/interior.jpg"
-              alt="The dining room at Saffron Table"
+              alt="The dining room at TarMasCafe"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
@@ -279,7 +279,7 @@ export function StorySection({ settings }) {
           <div className="absolute -bottom-6 -right-2 hidden max-w-[210px] rounded-2xl border border-cream-200/15 bg-charcoal-800 p-4 shadow-lift sm:block">
             <p className="font-display text-2xl text-gold-300">2016</p>
             <p className="mt-1 text-xs leading-relaxed text-cream-200/60">
-              The year we lit the grill on Larkin Street.
+              The year we lit the grill on Nowshehara-Mardan Road.
             </p>
           </div>
         </div>
@@ -291,12 +291,12 @@ export function StorySection({ settings }) {
           </h2>
           <div className="mt-5 space-y-4 text-sm leading-relaxed text-cream-200/70">
             <p>
-              Saffron Table began as a twelve-seat counter and a family book of spice blends. Today
+              TarMasCafe began as a twelve-seat counter and a family book of spice blends. Today
               the room is bigger, but the cooking has not moved: whole spices toasted each morning,
               meat and vegetables over live coals, and sauces finished to order.
             </p>
             <p>
-              We buy seasonally from Bay Area growers, bake our own breads, and keep a short menu so
+              We buy seasonally from local growers around Mardan, bake our own breads, and keep a short menu so
               every plate leaves the pass the way it should.
             </p>
           </div>
@@ -338,7 +338,7 @@ const REASONS = [
   {
     icon: Leaf,
     title: "Sourced with care",
-    text: "Seasonal produce from Bay Area farms, sustainable seafood, and halal meats we can name.",
+    text: "Seasonal produce from farms around Mardan, fresh ingredients, and halal meats we can name.",
   },
   {
     icon: Clock,

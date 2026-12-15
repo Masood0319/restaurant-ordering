@@ -109,8 +109,8 @@ const [adminPassword, staffPassword, customerPassword] = await Promise.all([
 
 const admin = await User.create({
   fullName: "Amara Sheikh",
-  email: "admin@saffrontable.com",
-  phone: "+1 (415) 555-0101",
+  email: "admin@tarmascafe.com",
+  phone: "+92 (937) 555-0101",
   passwordHash: adminPassword,
   role: "admin",
   mustChangePassword: true,
@@ -118,18 +118,18 @@ const admin = await User.create({
 
 const staff = await User.create({
   fullName: "Rohan Mehta",
-  email: "staff@saffrontable.com",
-  phone: "+1 (415) 555-0102",
+  email: "staff@tarmascafe.com",
+  phone: "+92 (937) 555-0102",
   passwordHash: staffPassword,
   role: "staff",
 });
 
 const customerSeeds = [
-  { fullName: "Priya Nair", email: "priya@example.com", phone: "+1 (415) 555-0134" },
-  { fullName: "Marcus Bell", email: "marcus@example.com", phone: "+1 (415) 555-0167" },
-  { fullName: "Elena Rossi", email: "elena@example.com", phone: "+1 (415) 555-0188" },
-  { fullName: "Daniel Okafor", email: "daniel@example.com", phone: "+1 (415) 555-0125" },
-  { fullName: "Sofia Alvarez", email: "sofia@example.com", phone: "+1 (415) 555-0193" },
+  { fullName: "Priya Nair", email: "priya@example.com", phone: "+92 (937) 555-0134" },
+  { fullName: "Marcus Bell", email: "marcus@example.com", phone: "+92 (937) 555-0167" },
+  { fullName: "Elena Rossi", email: "elena@example.com", phone: "+92 (937) 555-0188" },
+  { fullName: "Daniel Okafor", email: "daniel@example.com", phone: "+92 (937) 555-0125" },
+  { fullName: "Sofia Alvarez", email: "sofia@example.com", phone: "+92 (937) 555-0193" },
 ];
 
 const customers = [];
@@ -140,9 +140,9 @@ for (const entry of customerSeeds) {
       passwordHash: customerPassword,
       role: "customer",
       address: {
-        line1: "742 Valencia Street",
-        city: "San Francisco, CA",
-        postalCode: "94110",
+        line1: "Nowshehara-Mardan Road",
+        city: "Mardan, KP",
+        postalCode: "23200",
       },
       preferences: { orderUpdates: true, reservationUpdates: true, promotions: false },
     })
@@ -370,7 +370,7 @@ const dishSeeds = [
     preparationTime: 15,
   },
   {
-    name: "Saffron Table Burger",
+    name: "TarMasCafe Burger",
     category: "Burgers",
     price: 19.0,
     image: "/images/burger.jpg",
@@ -558,9 +558,9 @@ async function makeOrder({
     deliveryAddress:
       orderType === "delivery"
         ? {
-            line1: customer.address?.line1 || "742 Valencia Street",
-            city: customer.address?.city || "San Francisco, CA",
-            postalCode: customer.address?.postalCode || "94110",
+            line1: customer.address?.line1 || "Nowshehara-Mardan Road",
+            city: customer.address?.city || "Mardan, KP",
+            postalCode: customer.address?.postalCode || "23200",
           }
         : {},
     contactPhone: customer.phone,
@@ -581,7 +581,7 @@ async function makeOrder({
     order: order._id,
     customer: customer._id,
     amount: totals.totalAmount,
-    currency: "USD",
+    currency: "PKR",
     paymentMethod,
     provider: paymentMethod === "online" ? "stripe" : "manual",
     paymentStatus: paid ? "paid" : "unpaid",
@@ -608,7 +608,7 @@ const completedOrderOne = await makeOrder({
 const completedOrderTwo = await makeOrder({
   customer: marcus,
   items: [
-    { name: "Saffron Table Burger", qty: 2 },
+    { name: "TarMasCafe Burger", qty: 2 },
     { name: "Pomegranate Cooler", qty: 2 },
   ],
   orderType: "pickup",
@@ -800,7 +800,7 @@ await Review.create([
   },
   {
     customer: marcus._id,
-    menuItem: dishes["Saffron Table Burger"]._id,
+    menuItem: dishes["TarMasCafe Burger"]._id,
     order: completedOrderTwo._id,
     rating: 4,
     comment: "Great patty and the saffron aioli is a clever touch. Bun could be a touch softer.",
@@ -849,8 +849,8 @@ console.log(`  Orders       ${await Order.countDocuments()}`);
 console.log(`  Bookings     ${await Reservation.countDocuments()}`);
 console.log(`  Reviews      ${await Review.countDocuments()}`);
 console.log("\nDemo credentials");
-console.log("  Admin     admin@saffrontable.com / Admin@12345   (must set a new password on first sign-in)");
-console.log("  Staff     staff@saffrontable.com / Staff@12345");
+console.log("  Admin     admin@tarmascafe.com / Admin@12345   (must set a new password on first sign-in)");
+console.log("  Staff     staff@tarmascafe.com / Staff@12345");
 console.log("  Customer  priya@example.com     / Customer@12345");
 console.log("  Customer  marcus@example.com    / Customer@12345");
 console.log("  Customer  elena@example.com     / Customer@12345");

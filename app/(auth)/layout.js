@@ -9,7 +9,7 @@ export default function AuthLayout({ children }) {
       <div className="relative hidden overflow-hidden bg-charcoal-900 lg:block">
         <Image
           src="/images/hero-table.jpg"
-          alt="The Saffron Table dining room"
+          alt="The TarMasCafe dining room"
           fill
           priority
           sizes="50vw"
@@ -19,7 +19,7 @@ export default function AuthLayout({ children }) {
         <div className="relative flex h-full flex-col justify-between p-10 xl:p-14">
           <Logo variant="light" />
           <div className="max-w-md">
-            <p className="eyebrow text-gold-300">Modern Indian kitchen</p>
+            <p className="eyebrow text-gold-300">Pakistani kitchen</p>
             <h2 className="mt-3 font-display text-4xl leading-tight text-cream-50 xl:text-5xl">
               Your table, your order, remembered.
             </h2>
@@ -43,7 +43,7 @@ export default function AuthLayout({ children }) {
             </ul>
           </div>
           <p className="text-[11px] uppercase tracking-[0.24em] text-cream-200/40">
-            218 Larkin Street · San Francisco
+            Nowshehara-Mardan Road · Mardan, KP, Pakistan
           </p>
         </div>
       </div>

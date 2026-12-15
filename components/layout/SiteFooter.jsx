@@ -129,7 +129,7 @@ export function SiteFooter({ settings }) {
 
       <div className="border-t border-cream-200/10">
         <div className="container-page flex flex-col gap-2 py-5 text-xs text-cream-200/50 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Saffron Table. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} TarMasCafe. All rights reserved.</p>
           <p className="flex items-center gap-3">
             <span>Prepared fresh daily</span>
             <span className="hidden h-1 w-1 rounded-full bg-gold-400 sm:block" />

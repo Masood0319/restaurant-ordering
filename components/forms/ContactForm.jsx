@@ -74,7 +74,7 @@ export function ContactForm() {
         />
       </div>
       <div className="grid gap-4 sm:grid-cols-2">
-        <Input label="Phone (optional)" type="tel" placeholder="+1 (415) 555-0134" {...register("phone")} />
+        <Input label="Phone (optional)" type="tel" placeholder="+92 (937) 555-0134" {...register("phone")} />
         <Input
           label="Subject"
           placeholder="Private dining enquiry"

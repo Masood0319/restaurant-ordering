@@ -107,7 +107,7 @@ export const PATCH = route(async (request, context) => {
     await createNotification({
       recipient: user._id,
       title: "Account deactivated",
-      message: "Your Saffron Table account has been deactivated. Contact the restaurant if this is unexpected.",
+      message: "Your TarMasCafe account has been deactivated. Contact the restaurant if this is unexpected.",
       type: "account",
     });
   }

@@ -7,7 +7,7 @@ import { AddToCartButton } from "@/components/menu/AddToCartButton";
 import { buttonClass } from "@/components/ui/Button";
 import { formatCurrency } from "@/lib/utils";
 
-export function DishPurchasePanel({ item, currency = "USD" }) {
+export function DishPurchasePanel({ item, currency = "PKR" }) {
   const [quantity, setQuantity] = useState(1);
   const available = item.isAvailable !== false;
 

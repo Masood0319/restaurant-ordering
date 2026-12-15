@@ -15,7 +15,7 @@ const paymentSchema = new mongoose.Schema(
       index: true,
     },
     amount: { type: Number, required: true, min: 0 },
-    currency: { type: String, default: "USD", uppercase: true, maxlength: 3 },
+    currency: { type: String, default: "PKR", uppercase: true, maxlength: 3 },
     paymentMethod: {
       type: String,
       enum: ["cash", "pay_at_restaurant", "online"],

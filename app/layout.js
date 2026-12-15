@@ -17,11 +17,11 @@ const playfair = Playfair_Display({
 
 export const metadata = {
   title: {
-    default: "Saffron Table — Delicious Food, Exceptional Experiences",
-    template: "%s · Saffron Table",
+    default: "TarMasCafe — Delicious Food, Exceptional Experiences",
+    template: "%s · TarMasCafe",
   },
   description:
-    "Modern Indian kitchen and grill in San Francisco. Order online, reserve a table, and follow every dish from our wood-fired kitchen.",
+    "Pakistani kitchen and grill on Nowshehara-Mardan Road in Mardan, KP, Pakistan. Order online, reserve a table, and follow every dish from our wood-fired kitchen.",
 };
 
 export default function RootLayout({ children }) {

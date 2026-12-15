@@ -8,8 +8,8 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "Sign in" };
 
 const DEMO_ACCOUNTS = [
-  { role: "Admin", email: "admin@saffrontable.com", password: "Admin@12345" },
-  { role: "Staff", email: "staff@saffrontable.com", password: "Staff@12345" },
+  { role: "Admin", email: "admin@tarmascafe.com", password: "Admin@12345" },
+  { role: "Staff", email: "staff@tarmascafe.com", password: "Staff@12345" },
   { role: "Customer", email: "priya@example.com", password: "Customer@12345" },
 ];
 

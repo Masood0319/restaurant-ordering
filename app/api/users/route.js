@@ -91,12 +91,12 @@ export const POST = route(async (request) => {
 
   await createNotification({
     recipient: user._id,
-    title: "Your Saffron Table account is ready",
+    title: "Your TarMasCafe account is ready",
     message: `An account was created for you by ${admin.fullName}. Sign in and choose a new password.`,
     type: "account",
     link: "/account/password",
     email: true,
-    emailSubject: "Your Saffron Table staff account",
+    emailSubject: "Your TarMasCafe staff account",
   });
 
   return ok({ user: publicUser(user) }, 201);

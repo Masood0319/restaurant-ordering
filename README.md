@@ -1,4 +1,4 @@
-# Saffron Table — Restaurant Ordering & Table Reservation System
+# TarMasCafe — Restaurant Ordering & Table Reservation System
 
 A complete restaurant platform built as a single Next.js application: a public
 site with menu and online ordering, a live table-reservation book, and two
@@ -153,7 +153,7 @@ Fill in at least:
 MONGODB_URI=mongodb+srv://user:pass@cluster.mongodb.net/saffron-table
 AUTH_SECRET=<48 random bytes, hex>
 NEXT_PUBLIC_APP_URL=http://localhost:3000
-RESTAURANT_TIMEZONE=America/Los_Angeles
+RESTAURANT_TIMEZONE=Asia/Karachi
 ```
 
 Generate a secret with:
@@ -210,8 +210,8 @@ npm start
 
 | Role | Email | Password |
 | --- | --- | --- |
-| Administrator | `admin@saffrontable.com` | `Admin@12345` |
-| Staff | `staff@saffrontable.com` | `Staff@12345` |
+| Administrator | `admin@tarmascafe.com` | `Admin@12345` |
+| Staff | `staff@tarmascafe.com` | `Staff@12345` |
 | Customer | `priya@example.com` | `Customer@12345` |
 | Customer | `marcus@example.com` | `Customer@12345` |
 | Customer | `elena@example.com` | `Customer@12345` |

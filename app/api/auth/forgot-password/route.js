@@ -39,11 +39,11 @@ export const POST = route(async (request) => {
     if (isEmailConfigured()) {
       const result = await sendEmail({
         to: user.email,
-        subject: "Reset your Saffron Table password",
+        subject: "Reset your TarMasCafe password",
         html: emailTemplate({
           heading: "Reset your password",
           intro:
-            "We received a request to reset the password on your Saffron Table account. This link expires in one hour.",
+            "We received a request to reset the password on your TarMasCafe account. This link expires in one hour.",
           ctaLabel: "Choose a new password",
           ctaUrl: resetUrl,
         }),

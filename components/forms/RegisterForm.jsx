@@ -101,7 +101,7 @@ export function RegisterForm({ nextPath }) {
           label="Contact number"
           type="tel"
           autoComplete="tel"
-          placeholder="+1 (415) 555-0134"
+          placeholder="+92 (937) 555-0134"
           error={errors.phone?.message}
           {...register("phone")}
         />

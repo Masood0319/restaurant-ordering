@@ -44,13 +44,13 @@ export const POST = route(async (request) => {
 
   await createNotification({
     recipient: user._id,
-    title: "Welcome to Saffron Table",
+    title: "Welcome to TarMasCafe",
     message:
       "Your account is ready. Explore the menu, book a table, and track every order from your dashboard.",
     type: "account",
     link: "/customer/dashboard",
     email: true,
-    emailSubject: "Welcome to Saffron Table",
+    emailSubject: "Welcome to TarMasCafe",
   });
 
   return ok({ user: publicUser(user) }, 201);

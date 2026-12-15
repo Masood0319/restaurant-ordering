@@ -16,7 +16,7 @@ export default async function AccountPasswordPage() {
     <div className="flex min-h-screen items-center justify-center bg-cream-50/60 px-4 py-12">
       <div className="w-full max-w-xl">
         <Link href="/" className="text-xs font-medium text-charcoal-400 hover:text-burgundy-700">
-          ← Saffron Table
+          ← TarMasCafe
         </Link>
 
         <div className="card mt-4 overflow-hidden">

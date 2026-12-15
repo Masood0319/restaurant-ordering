@@ -22,7 +22,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Reserve a table",
   description:
-    "Check live table availability at Saffron Table and request a reservation for your party.",
+    "Check live table availability at TarMasCafe and request a reservation for your party.",
 };
 
 export default async function ReservationsPage() {

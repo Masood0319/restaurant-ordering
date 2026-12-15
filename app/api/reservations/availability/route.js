@@ -44,7 +44,7 @@ export const GET = route(async (request) => {
       maxAdvanceDays: settings.maxAdvanceDays,
       maxGuests: settings.maxGuestsPerReservation,
       cancellationWindowHours: settings.cancellationWindowHours,
-      timezone: process.env.RESTAURANT_TIMEZONE || "America/Los_Angeles",
+      timezone: process.env.RESTAURANT_TIMEZONE || "Asia/Karachi",
     },
   });
 });

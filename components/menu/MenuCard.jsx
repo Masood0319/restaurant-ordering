@@ -5,7 +5,7 @@ import { AddToCartButton } from "@/components/menu/AddToCartButton";
 import { Badge } from "@/components/ui/Badge";
 import { formatCurrency } from "@/lib/utils";
 
-export function MenuCard({ item, currency = "USD", priority = false }) {
+export function MenuCard({ item, currency = "PKR", priority = false }) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-charcoal-100 bg-white shadow-soft transition duration-300 hover:-translate-y-0.5 hover:shadow-lift">
       <Link

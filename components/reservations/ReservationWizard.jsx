@@ -35,7 +35,7 @@ const STEPS = [
 ];
 
 export function ReservationWizard({ settings, user }) {
-  const timeZone = settings.timezone || "America/Los_Angeles";
+  const timeZone = settings.timezone || "Asia/Karachi";
   const minDate = todayKeyInZone(timeZone);
   const maxDate = addDaysToKey(minDate, Number(settings.maxAdvanceDays) || 60);
 
@@ -460,7 +460,7 @@ export function ReservationWizard({ settings, user }) {
               type="tel"
               value={phone}
               onChange={(event) => setPhone(event.target.value)}
-              placeholder="+1 (415) 555-0134"
+              placeholder="+92 (937) 555-0134"
               required
             />
 

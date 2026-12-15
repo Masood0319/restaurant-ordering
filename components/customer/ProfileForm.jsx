@@ -70,7 +70,7 @@ export function ProfileForm({ user }) {
           value={form.phone}
           onChange={(event) => set("phone", event.target.value)}
           error={errors.phone}
-          placeholder="+1 (415) 555-0134"
+          placeholder="+92 (937) 555-0134"
           required
         />
       </div>

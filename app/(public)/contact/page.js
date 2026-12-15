@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata = {
   title: "Contact",
-  description: "Find Saffron Table in San Francisco, call us, or send the team a message.",
+  description: "Find TarMasCafe on Nowshehara-Mardan Road in Mardan, call us, or send the team a message.",
 };
 
 export default async function ContactPage() {
@@ -100,7 +100,7 @@ export default async function ContactPage() {
             <div className="bg-burgundy-600 px-5 py-4 text-cream-100">
               <p className="font-display text-lg text-cream-50">Private dining</p>
               <p className="mt-1 text-xs text-cream-200/70">
-                The Saffron Room seats up to 24 guests with a set menu.
+                The TarMasCafe dining room seats up to 24 guests with a set menu.
               </p>
             </div>
             <div className="p-5">
