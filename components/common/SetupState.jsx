@@ -30,8 +30,8 @@ export function SetupState({ title = "Connect the database to load the restauran
             </span>
             <span className="flex flex-wrap items-center gap-2">
               <Terminal className="h-4 w-4 text-gold-600" />
-              Run <code className="rounded bg-white px-1.5 py-0.5 text-xs">npm run seed</code> to
-              create the menu, tables, staff and demo customers.
+              Once MongoDB is connected, a starter menu is created automatically if the menu is
+              empty. The full demo seed is optional and resets restaurant data.
             </span>
           </li>
           <li className="flex gap-3">
@@ -41,7 +41,7 @@ export function SetupState({ title = "Connect the database to load the restauran
             <span className="flex flex-wrap items-center gap-2">
               <FileText className="h-4 w-4 text-gold-600" />
               Restart <code className="rounded bg-white px-1.5 py-0.5 text-xs">npm run dev</code>{" "}
-              and sign in with the seeded administrator account.
+              and register a customer account to place an order.
             </span>
           </li>
         </ol>

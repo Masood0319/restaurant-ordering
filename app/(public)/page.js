@@ -1,6 +1,7 @@
 import { connectDB } from "@/lib/mongodb";
 import { getPublicSettingsSafe } from "@/lib/settings";
 import { getBestSellerIds, getTestimonials, listCategories } from "@/lib/queries";
+import { ensureDefaultMenu } from "@/lib/default-menu";
 import { reviewStats } from "@/lib/reports";
 import { SetupState } from "@/components/common/SetupState";
 import {
@@ -39,6 +40,7 @@ function serializeMenuItem(item) {
 
 async function getHomeData() {
   await connectDB();
+  await ensureDefaultMenu();
 
   const [settings, categories, popularDocs, testimonials, rating] = await Promise.all([
     getPublicSettingsSafe(),

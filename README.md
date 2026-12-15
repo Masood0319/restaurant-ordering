@@ -176,6 +176,9 @@ npm run seed
 This **wipes** the restaurant collections (users, menu, tables, orders,
 reservations, payments, reviews, notifications, settings) and recreates a
 complete demo restaurant. Use it only on a development or demo database.
+When the app connects to an empty database, it automatically creates starter
+menu categories and dishes. Existing menu data is left untouched; orders still
+require a configured MongoDB database.
 
 ### 4. Run
 
@@ -536,9 +539,10 @@ Other rules:
    `NEXT_PUBLIC_APP_URL` (your production origin), `RESTAURANT_TIMEZONE`, and
    any optional integration keys.
 3. Build command `npm run build`, output handled by the Next.js preset.
-4. After the first deploy, run the seed once against the production database if
-   you want the demo content (`MONGODB_URI=... npm run seed`), then change the
-   demo passwords.
+4. On first menu or home page load, an empty menu is populated with starter
+   dishes. The full demo seed (`npm run seed`) also creates demo accounts and
+   sample orders, but it wipes existing data; only run it against a disposable
+   database.
 
 Notes:
 
